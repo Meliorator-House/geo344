@@ -1,0 +1,15 @@
+{
+  "name": "АвтоПрайс",
+  "short_name": "АвтоПрайс",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f3f4f1",
+  "theme_color": "#f2c94c",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
